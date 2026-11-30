@@ -33,7 +33,7 @@ library(terra)   # read and plot the SpatRaster maps
 # ------------------------------- USER SETTINGS -------------------------------
 
 # Folder with the RDS maps (same as out_dir of the correlation script)
-in_dir   <- "~/Escritorio/UCM_Madrid/Correlations/Correlations/Correlations_maps" # path to Correlations_maps
+in_dir   <- "/Correlations_maps" # path to Correlations_maps (from WI_pixelwise_monthly_correlations.R)
 # Folder where the figures are saved (created if it does not exist)
 plot_dir <- file.path(in_dir, "Figures")
 
