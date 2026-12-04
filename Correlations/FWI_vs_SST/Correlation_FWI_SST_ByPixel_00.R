@@ -28,8 +28,7 @@
 #   lag = 2 and target month = July means: SST of May vs FWI of July.
 #
 # SHORT SERIES
-#   NOAA OISST starts in Sep-1981 (Mediterranean) and Jan-2000 (North
-#   Atlantic), so those maps use fewer months than the ERSSTv6 maps (check
+#   NOAA OISST starts in Sep-1981, so those maps use fewer months than the ERSSTv6 maps (check
 #   the 'n' layer). Pixels with fewer than min_pairs valid pairs stay NA.
 #
 # FILE NAMES CREATED
@@ -63,7 +62,7 @@ sst_files <- tribble(
   "ERSST-MED",  "ERSSTv6_Mediterranean_1960-01_to_2026-10.csv",
   "ERSST-NATL", "ERSSTv6_NorthAtlantic_1960-01_to_2026-10.csv",
   "OISST-MED",  "NOAA_OISST_Mediterranean_1981-09-01_to_2025-12-31.csv",
-  "OISST-NATL", "NOAA_OISST_North_Atlantic_2000-01-01_to_2025-12-31.csv"
+  "OISST-NATL", "NOAA_OISST_North_Atlantic_1981-09-01_to_2025-12-31.csv"
 )
 
 # Which columns of the SST CSVs are used: "anomaly" ("Anomalía SST <region>")
