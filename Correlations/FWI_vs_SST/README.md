@@ -24,7 +24,7 @@ The workflow is organized into four main scripts covering both national-scale (a
 
 ---
 
-## 🔬 Methodology & Key Conventions
+## Methodology & Key Conventions
 
 * **Lead-Lag Convention:** SST always **leads** FWI. For example, in the monthly scripts, `lag = 2` with target month `July` correlates **May SST** against **July FWI**. In the seasonal script, lags are counted backward from the first day of the target season (e.g., for `JJAS`, `lag = 1` corresponds to May).
 * **Data Preprocessing:**
@@ -37,7 +37,7 @@ The workflow is organized into four main scripts covering both national-scale (a
 
 ---
 
-## 📂 Input Data Requirements
+## Input Data Requirements
 
 To run the scripts, configure the input/output paths at the top of each file (`USER SETTINGS` / section `0`). The pipeline expects:
 
@@ -53,7 +53,7 @@ To run the scripts, configure the input/output paths at the top of each file (`U
 
 ---
 
-## 🛠️ Dependencies & Usage
+## Dependencies & Usage
 
 ### R Packages Required
 Ensure the following packages are installed before running the scripts:
