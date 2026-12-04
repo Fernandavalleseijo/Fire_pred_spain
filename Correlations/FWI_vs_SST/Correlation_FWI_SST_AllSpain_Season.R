@@ -31,8 +31,7 @@
 #   mean FWI of the season.
 #
 # SAMPLE SIZE WARNING
-#   One value per year -> n is about 40-65 for ERSSTv6 and the Mediterranean
-#   OISST, and only ~25 for the North Atlantic OISST (starts in 2000). Only
+#   One value per year -> n is about 40-65 for ERSSTv6 and the OISST. Only
 #   |r| > ~0.3 (ERSST) or |r| > ~0.4 (short series) can be significant, and
 #   running many configurations multiplies the chances of false positives.
 #   Do not pick the configuration with the best-looking result without
@@ -62,7 +61,7 @@ sst_files <- tribble(
   "ERSST-MED",  "ERSSTv6_Mediterranean_1960-01_to_2026-10.csv",
   "ERSST-NATL", "ERSSTv6_NorthAtlantic_1960-01_to_2026-10.csv",
   "OISST-MED",  "NOAA_OISST_Mediterranean_1981-09-01_to_2025-12-31.csv",
-  "OISST-NATL", "NOAA_OISST_North_Atlantic_2000-01-01_to_2025-12-31.csv"
+  "OISST-NATL", "NOAA_OISST_North_Atlantic_1981-09-01_to_2025-12-31.csv"
 )
 
 # Which columns of the SST CSVs are used: "anomaly" ("Anomalía SST <region>")
