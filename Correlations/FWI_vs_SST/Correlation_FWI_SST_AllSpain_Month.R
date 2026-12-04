@@ -27,7 +27,7 @@
 # PERIODS
 #   Everything is cut to 1961-01-01 / 2025-12-31 (same as the FWI).
 #   ERSSTv6 covers the whole period, NOAA OISST only starts in Sep-1981
-#   (Mediterranean) or Jan-2000 (North Atlantic), so those series have fewer
+#   , so those series have fewer
 #   valid pairs. Compare their correlations with care.
 #
 # INDEX NAMES
@@ -57,7 +57,7 @@ sst_files <- tribble(
   "ERSST-MED",  "ERSSTv6_Mediterranean_1960-01_to_2026-10.csv",
   "ERSST-NATL", "ERSSTv6_NorthAtlantic_1960-01_to_2026-10.csv",
   "OISST-MED",  "NOAA_OISST_Mediterranean_1981-09-01_to_2025-12-31.csv",
-  "OISST-NATL", "NOAA_OISST_North_Atlantic_2000-01-01_to_2025-12-31.csv"
+  "OISST-NATL", "NOAA_OISST_North_Atlantic_1981-09-01_to_2025-12-31.csv"
 )
 
 # Which columns of the SST CSVs are used:
