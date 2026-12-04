@@ -47,9 +47,9 @@ To run the scripts, configure the input/output paths at the top of each file (`U
    * `ERSSTv6_Mediterranean_1960-01_to_2026-10.csv` (Monthly, full period)
    * `ERSSTv6_NorthAtlantic_1960-01_to_2026-10.csv` (Monthly, full period)
    * `NOAA_OISST_Mediterranean_1981-09-01_to_2025-12-31.csv` (Daily, starts Sep 1981)
-   * `NOAA_OISST_North_Atlantic_2000-01-01_to_2025-12-31.csv` (Daily, starts Jan 2000)
+   * `NOAA_OISST_North_Atlantic_1981-09-01_to_2025-12-31.csv` ((Daily, starts Sep 1981)
 
-> **Note on Sample Sizes:** Because NOAA OISST records start later (1981 and 2000) than ERSSTv6 (1961), correlations involving OISST rely on fewer valid pairs (`n`). Always inspect the `n` column/layer when comparing datasets.
+> **Note on Sample Sizes:** Because NOAA OISST records start later (1981) than ERSSTv6 (1961), correlations involving OISST rely on fewer valid pairs (`n`). Always inspect the `n` column/layer when comparing datasets.
 
 ---
 
